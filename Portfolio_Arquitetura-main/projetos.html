@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Arquitetura</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        .grid-projetos {
+            column-count: 3;
+            column-gap: 30px;
+            padding: 40px 80px;
+        }
+
+        .projeto-card {
+            break-inside: avoid;
+            margin-bottom: 35px;
+        }
+
+        .projeto-card img {
+            width: 100%;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            filter: brightness(0.95);
+            transition: .3s;
+        }
+
+        .projeto-card img:hover {
+            transform: scale(1.02);
+            filter: brightness(0.85);
+        }
+
+        .projeto-card h5 {
+            color: var(--azul-principal);
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .projeto-card span {
+            color: var(--dourado);
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="inicio.html">ARQUITETURA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">SOBRE</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projetos.html">PROJETOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">GALERIA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">CONTATO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- TÍTULO -->
+    <div class="text-center mt-5 mb-3">
+        <h2 class="fw-bold" style="color: var(--azul-principal);">Projetos</h2>
+        <p>Conheça alguns dos projetos assinados com foco em estética, funcionalidade e bem-estar.</p>
+    </div>
+
+    <!-- GRID DE PROJETOS -->
+    <section class="grid-projetos">
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+            <h5>Residência Horizonte</h5>
+            <span>2024</span>
+        </div>
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed" alt="">
+            <h5>Casa Aurora</h5>
+            <span>2023</span>
+        </div>
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf" alt="">
+            <h5>Refúgio Miramar</h5>
+            <span>2024</span>
+        </div>
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1502005097973-6a7082348e28" alt="">
+            <h5>Apartamento Terraço</h5>
+            <span>2022</span>
+        </div>
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb" alt="">
+            <h5>Casa Vale Verde</h5>
+            <span>2023</span>
+        </div>
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb" alt="">
+            <h5>Hotel Miratempo</h5>
+            <span>2024</span>
+        </div>
+
+
+        <div class="projeto-card">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811" alt="">
+            <h5>Casa Essência</h5>
+            <span>2023</span>
+        </div>
+
+    </section>
+
+</body>
+</html>

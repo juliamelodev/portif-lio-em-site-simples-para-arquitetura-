@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria | Arquitetura</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        .grid-galeria {
+            padding: 40px 80px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .grid-galeria img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 6px;
+            transition: .3s ease;
+            filter: brightness(0.92);
+        }
+
+        .grid-galeria img:hover {
+            transform: scale(1.03);
+            filter: brightness(0.75);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="inicio.html">ARQUITETURA</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">SOBRE</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projetos.html">PROJETOS</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="galeria.html">GALERIA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">CONTATO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="text-center mt-5 mb-3">
+        <h2 class="fw-bold" style="color: var(--azul-principal);">Galeria</h2>
+        <p>Imagens de ambientes, composições e detalhes arquitetônicos.</p>
+    </div>
+
+    <!-- GRID -->
+    <section class="grid-galeria">
+
+        <img src="https://images.unsplash.com/photo-1615874968930-3dbfc233f64c">
+        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+        <img src="https://images.unsplash.com/photo-1598300058704-08f497b6f46b">
+        <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed">
+        <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471">
+        <img src="https://images.unsplash.com/photo-1552321554-6a0b4a49b3ab">
+        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914">
+        <img src="https://images.unsplash.com/photo-1590176223443-3a9b99adcee4">
+
+    </section>
+
+</body>
+</html>
